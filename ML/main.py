@@ -1,5 +1,5 @@
 """
-KISAAN RADAR — Orange Economy Intelligence Platform
+Orange-Chain — Orange Economy Intelligence Platform
 FastAPI Backend v2.0
 
 Endpoints:
@@ -22,7 +22,7 @@ from typing import Optional
 import warnings
 warnings.filterwarnings('ignore')
 
-app = FastAPI(title="ORANGE CHAIN — Orange Intelligence API", version="2.0")
+app = FastAPI(title="ORANGE-CHAIN — Orange Intelligence API", version="2.0")
 
 app.add_middleware(
     CORSMiddleware,
@@ -481,7 +481,7 @@ def list_markets():
 @app.get("/")
 def root():
     return {
-        "name":      "ORANGE CHAIN — Orange Intelligence API",
+        "name":      "ORANGE-CHAIN — Orange Intelligence API",
         "version":   "2.0",
         "endpoints": [
             "GET /predict?market=Nagpur APMC&date=2026-04-01",
